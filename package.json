@@ -1,0 +1,17 @@
+{
+  "name": "lab6-devops-testing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test:api": "newman run Student-API-Tests.json --reporters cli,json --reporter-json-export newman-report.json"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@sonar/scan": "^5.1.0",
+    "newman": "^6.2.3"
+  }
+}

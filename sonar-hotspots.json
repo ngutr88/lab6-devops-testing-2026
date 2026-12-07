@@ -1,0 +1,68 @@
+{
+  "paging": {
+    "pageIndex": 1,
+    "pageSize": 100,
+    "total": 2
+  },
+  "hotspots": [
+    {
+      "key": "AaJOXm-zslwR9yhX1eN3",
+      "component": "devops-lab6:server.js",
+      "project": "devops-lab6",
+      "securityCategory": "insecure-conf",
+      "vulnerabilityProbability": "LOW",
+      "status": "TO_REVIEW",
+      "line": 7,
+      "message": "Make sure that enabling CORS is safe here.",
+      "author": "",
+      "creationDate": "2026-12-07T02:37:39+0000",
+      "updateDate": "2026-12-07T02:37:39+0000",
+      "textRange": {
+        "startLine": 7,
+        "endLine": 7,
+        "startOffset": 8,
+        "endOffset": 14
+      },
+      "flows": [],
+      "ruleKey": "javascript:S5122",
+      "messageFormattings": []
+    },
+    {
+      "key": "AaJOXm-yslwR9yhX1eN2",
+      "component": "devops-lab6:server.js",
+      "project": "devops-lab6",
+      "securityCategory": "others",
+      "vulnerabilityProbability": "LOW",
+      "status": "TO_REVIEW",
+      "line": 4,
+      "message": "Make sure disclosing the fingerprinting of this web technology is safe here.",
+      "author": "",
+      "creationDate": "2026-12-07T02:37:39+0000",
+      "updateDate": "2026-12-07T02:37:39+0000",
+      "textRange": {
+        "startLine": 4,
+        "endLine": 4,
+        "startOffset": 6,
+        "endOffset": 9
+      },
+      "flows": [],
+      "ruleKey": "javascript:S5689",
+      "messageFormattings": []
+    }
+  ],
+  "components": [
+    {
+      "key": "devops-lab6",
+      "qualifier": "TRK",
+      "name": "DevOps Lab 6 - Student API",
+      "longName": "DevOps Lab 6 - Student API"
+    },
+    {
+      "key": "devops-lab6:server.js",
+      "qualifier": "FIL",
+      "name": "server.js",
+      "longName": "server.js",
+      "path": "server.js"
+    }
+  ]
+}

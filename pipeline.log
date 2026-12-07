@@ -1,0 +1,160 @@
+[1/4] SonarQube analysis
+09:43:44.926 INFO  Scanner configuration file: NONE
+09:43:44.929 INFO  Project root configuration file: D:\Cat o C\Documents_Codex\2026-12-07\https-github-com-phamthuongblog-vhbtpm-devops\work\lab6-devops-testing\sonar-project.properties
+09:43:44.961 INFO  SonarScanner CLI 6.2.1.4610
+09:43:44.965 INFO  Java 22.0.2 Oracle Corporation (64-bit)
+09:43:44.969 INFO  Windows 10 10.0 amd64
+09:43:45.001 INFO  User cache: C:\Users\HP ZBOOK STUDIO G4\.sonar\cache
+09:43:46.995 INFO  Communicating with SonarQube Server 9.9.8.100196
+09:43:47.649 INFO  Load global settings
+09:43:47.892 INFO  Load global settings (done) | time=248ms
+09:43:47.896 INFO  Server id: 147B411E-AaJOGCdQTy6F1jb81_pj
+09:43:47.903 INFO  User cache: C:\Users\HP ZBOOK STUDIO G4\.sonar\cache
+09:43:47.910 INFO  Load/download plugins
+09:43:47.910 INFO  Load plugins index
+09:43:47.978 INFO  Load plugins index (done) | time=68ms
+09:43:48.171 INFO  Load/download plugins (done) | time=261ms
+09:43:49.534 INFO  Process project properties
+09:43:49.566 INFO  Process project properties (done) | time=32ms
+09:43:49.577 INFO  Execute project builders
+09:43:49.577 INFO  Execute project builders (done) | time=0ms
+09:43:49.602 INFO  Project key: devops-lab6
+09:43:49.603 INFO  Base dir: D:\Cat o C\Documents_Codex\2026-12-07\https-github-com-phamthuongblog-vhbtpm-devops\work\lab6-devops-testing
+09:43:49.603 INFO  Working dir: D:\Cat o C\Documents_Codex\2026-12-07\https-github-com-phamthuongblog-vhbtpm-devops\work\lab6-devops-testing\.scannerwork
+09:43:49.626 INFO  Load project settings for component key: 'devops-lab6'
+09:43:49.693 INFO  Load project settings for component key: 'devops-lab6' (done) | time=67ms
+09:43:50.211 WARN  SCM provider autodetection failed. Please use "sonar.scm.provider" to define SCM of your project, or disable the SCM Sensor in the project settings.
+09:43:50.233 INFO  Load quality profiles
+09:43:50.315 INFO  Load quality profiles (done) | time=82ms
+09:43:50.339 INFO  Load active rules
+09:43:54.071 INFO  Load active rules (done) | time=3732ms
+09:43:54.082 INFO  Load analysis cache
+09:43:54.170 INFO  Load analysis cache (3.5 kB) | time=88ms
+09:43:54.355 INFO  Load project repositories
+09:43:54.396 INFO  Load project repositories (done) | time=41ms
+09:43:54.464 INFO  Indexing files...
+09:43:54.464 INFO  Project configuration:
+09:43:54.465 INFO    Excluded sources: node_modules/**
+09:43:54.538 INFO  1 file indexed
+09:43:54.539 INFO  0 files ignored because of inclusion/exclusion patterns
+09:43:54.541 INFO  Quality profile for js: Sonar way
+09:43:54.542 INFO  ------------- Run sensors on module DevOps Lab 6 - Student API
+09:43:54.715 INFO  Load metrics repository
+09:43:54.791 INFO  Load metrics repository (done) | time=76ms
+09:43:59.334 INFO  Sensor JaCoCo XML Report Importer [jacoco]
+09:43:59.334 INFO  'sonar.coverage.jacoco.xmlReportPaths' is not defined. Using default locations: target/site/jacoco/jacoco.xml,target/site/jacoco-it/jacoco.xml,build/reports/jacoco/test/jacocoTestReport.xml
+09:43:59.342 INFO  No report imported, no coverage information will be imported by JaCoCo XML Report Importer
+09:43:59.342 INFO  Sensor JaCoCo XML Report Importer [jacoco] (done) | time=8ms
+09:43:59.342 INFO  Sensor JavaScript analysis [javascript]
+09:44:39.373 WARN  Node.js version 24 is not recommended, you might experience issues. Please use a recommended version of Node.js [16, 18]
+09:44:39.396 INFO  1 source file to be analyzed
+09:44:41.566 INFO  1/1 source file has been analyzed
+09:44:41.567 INFO  Hit the cache for 0 out of 1
+09:44:41.569 INFO  Miss the cache for 1 out of 1: ANALYSIS_MODE_INELIGIBLE [1/1]
+09:44:41.570 INFO  Sensor JavaScript analysis [javascript] (done) | time=42227ms
+09:44:41.572 INFO  Sensor TypeScript analysis [javascript]
+09:44:41.572 INFO  No input files found for analysis
+09:44:41.572 INFO  Hit the cache for 0 out of 0
+09:44:41.573 INFO  Miss the cache for 0 out of 0
+09:44:41.573 INFO  Sensor TypeScript analysis [javascript] (done) | time=2ms
+09:44:41.573 INFO  Sensor CSS Rules [javascript]
+09:44:41.573 INFO  No CSS, PHP, HTML or VueJS files are found in the project. CSS analysis is skipped.
+09:44:41.573 INFO  Sensor CSS Rules [javascript] (done) | time=0ms
+09:44:41.573 INFO  Sensor C# Project Type Information [csharp]
+09:44:41.574 INFO  Sensor C# Project Type Information [csharp] (done) | time=1ms
+09:44:41.574 INFO  Sensor C# Analysis Log [csharp]
+09:44:41.590 INFO  Sensor C# Analysis Log [csharp] (done) | time=16ms
+09:44:41.591 INFO  Sensor C# Properties [csharp]
+09:44:41.591 INFO  Sensor C# Properties [csharp] (done) | time=0ms
+09:44:41.591 INFO  Sensor HTML [web]
+09:44:41.593 INFO  Sensor HTML [web] (done) | time=2ms
+09:44:41.593 INFO  Sensor TextAndSecretsSensor [text]
+09:44:41.606 INFO  1 source file to be analyzed
+09:44:41.618 INFO  1/1 source file has been analyzed
+09:44:41.619 INFO  Sensor TextAndSecretsSensor [text] (done) | time=26ms
+09:44:41.619 INFO  Sensor VB.NET Project Type Information [vbnet]
+09:44:41.622 INFO  Sensor VB.NET Project Type Information [vbnet] (done) | time=3ms
+09:44:41.622 INFO  Sensor VB.NET Analysis Log [vbnet]
+09:44:41.654 INFO  Sensor VB.NET Analysis Log [vbnet] (done) | time=32ms
+09:44:41.655 INFO  Sensor VB.NET Properties [vbnet]
+09:44:41.655 INFO  Sensor VB.NET Properties [vbnet] (done) | time=0ms
+09:44:41.655 INFO  Sensor IaC Docker Sensor [iac]
+09:44:41.658 INFO  0 source files to be analyzed
+09:44:41.745 INFO  0/0 source files have been analyzed
+09:44:41.745 INFO  Sensor IaC Docker Sensor [iac] (done) | time=90ms
+09:44:41.751 INFO  ------------- Run sensors on project
+09:44:41.860 INFO  Sensor Analysis Warnings import [csharp]
+09:44:41.862 INFO  Sensor Analysis Warnings import [csharp] (done) | time=2ms
+09:44:41.862 INFO  Sensor Zero Coverage Sensor
+09:44:41.877 INFO  Sensor Zero Coverage Sensor (done) | time=15ms
+09:44:41.885 INFO  SCM Publisher No SCM system was detected. You can use the 'sonar.scm.provider' property to explicitly specify it.
+09:44:41.891 INFO  CPD Executor Calculating CPD for 1 file
+09:44:41.899 INFO  CPD Executor CPD calculation finished (done) | time=8ms
+09:44:42.001 INFO  Analysis report generated in 99ms, dir size=131.9 kB
+09:44:42.195 INFO  Analysis report compressed in 194ms, zip size=22.1 kB
+09:44:42.351 INFO  Analysis report uploaded in 155ms
+09:44:42.359 INFO  ANALYSIS SUCCESSFUL, you can find the results at: http://127.0.0.1:9001/dashboard?id=devops-lab6
+09:44:42.359 INFO  Note that you will be able to access the updated dashboard once the server has processed the submitted analysis report
+09:44:42.359 INFO  More about the report processing at http://127.0.0.1:9001/api/ce/task?id=AaJOY6LKCfQWpGyCJ8rp
+09:44:53.650 INFO  Analysis total time: 1:05.176 s
+09:44:53.652 INFO  EXECUTION SUCCESS
+09:44:53.653 INFO  Total time: 1:08.734s
+
+
+[2/4] Starting API
+Student API running at http://localhost:3000
+[3/4] Newman functional tests
+(node:1812) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
+(Use `node --trace-deprecation ...` to show where the warning was created)
+newman
+
+Student API Tests
+
+→ GET All Students
+  GET http://localhost:3000/api/students [200 OK, 477B, 84ms]
+  √  Status code is 200
+  √  Response has success field
+  √  Data is an array
+  √  Has at least 3 students
+  √  Response time < 200ms
+
+→ GET Student by ID
+  GET http://localhost:3000/api/students/SV001 [200 OK, 350B, 13ms]
+  √  Status code is 200
+  √  Returns correct student
+
+→ POST Create Student
+  POST http://localhost:3000/api/students [201 Created, 353B, 101ms]
+  √  Status code is 201
+  √  Returns created student
+
+→ GET Student Not Found (404)
+  GET http://localhost:3000/api/students/SV999 [404 Not Found, 321B, 9ms]
+  √  Status code is 404
+  √  Returns error message
+
+→ POST Missing Fields (Validation)
+  POST http://localhost:3000/api/students [400 Bad Request, 329B, 11ms]
+  √  Status code is 400
+
+┌─────────────────────────┬───────────────────┬──────────────────┐
+│                         │          executed │           failed │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│              iterations │                 1 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│                requests │                 5 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│            test-scripts │                 5 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│      prerequest-scripts │                 0 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│              assertions │                12 │                0 │
+├─────────────────────────┴───────────────────┴──────────────────┤
+│ total run duration: 806ms                                      │
+├────────────────────────────────────────────────────────────────┤
+│ total data received: 473B (approx)                             │
+├────────────────────────────────────────────────────────────────┤
+│ average response time: 43ms [min: 9ms, max: 101ms, s.d.: 40ms] │
+└────────────────────────────────────────────────────────────────┘
+[4/4] ZAP active scan (local lab only)
+All 4 stages completed. Findings are retained for this deliberately vulnerable lab.
